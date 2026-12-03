@@ -28,7 +28,7 @@ The project also explores market trend analysis and property investment opportun
 - Data Modeling
 - Data Visualization
 
-**📈 Dashboard Features**
+**Dashboard Features**
 
 - Real Estate Market Overview
 - Property Sales Analysis
